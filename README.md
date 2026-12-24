@@ -42,15 +42,6 @@ If the Arduino restarts when the servo moves, power the servo from a separate 5V
 
 ## How it works
 
-```mermaid
-flowchart LR
-  A[HC-SR04 and servo] --> B[Arduino firmware]
-  B -- "angle, distance" --> C[Group echoes]
-  C --> D[Track targets]
-  D --> E[Radar display]
-  D -- "aim correction" --> B
-```
-
 1. **Measure.** The firmware pings twice at each angle. If the two distances differ by more than 4 cm, a third ping decides. The speed of sound is set from the room temperature (`TEMP_C`).
 2. **Group.** Echoes at neighbouring angles and similar distances become one object. A single echo on its own is dropped as noise.
 3. **Track.** Each object is matched to a known target by where that target should be by now. An alpha-beta filter smooths its position and estimates its velocity.

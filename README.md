@@ -1,12 +1,12 @@
-# AEGIS-X
+# Ultrasonic Radar (AEGIS-X)
 
 A radar made from one ultrasonic sensor on a servo. An Arduino sweeps the sensor and measures distances, and a desktop display turns the echoes into tracked targets that you can lock on to and follow.
 
-You don't need the hardware to try it. With no Arduino plugged in, the display runs a simulation.
+![The radar sweeping the room, then locking on to a target](docs/demo.gif)
 
-![The display locked on to a target in simulation mode](docs/tracking.png)
+*The display in simulation mode. It sweeps the room, then locks on to a target and scans only the red window around it.*
 
-*Simulation mode, locked on to target T4. The servo stops its full sweep and scans only the red window.*
+**[Play with a 3D model of it in your browser](https://ayushmoni.in/#aegis-x)**
 
 ## What it does
 
@@ -18,6 +18,8 @@ You don't need the hardware to try it. With no Arduino plugged in, the display r
 - Records readings to CSV and saves screenshots
 
 ## Try it without hardware
+
+With no Arduino plugged in, the display runs a simulation.
 
 1. Install [Processing 4](https://processing.org/download).
 2. Open `radar_display/radar_display.pde`. The other tabs open with it.
